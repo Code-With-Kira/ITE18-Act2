@@ -21,11 +21,11 @@ bun install
 ```
 ##Screenshots
 
-[Home Page](/screenshots/home.png)
+![Home Page](/screenshots/home.png)
 
-[Student Page](/screenshots/student.png)
+![Student Page](/screenshots/student.png)
 
-[About Page](/screenshots/about.png)
+![About Page](/screenshots/about.png)
 
 ## Development Server
 
